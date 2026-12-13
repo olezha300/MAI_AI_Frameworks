@@ -31,10 +31,12 @@
 
 ## Воспроизведение
 
-Проверено на macOS arm64 с CPython 3.15.2. Версии всех 11 пакетов совпали с [requirements.txt](requirements.txt), проверены их импорт и совместимость по метаданным. В этом окружении использованы NumPy 2.5.5, pandas 3.1.2, SciPy 1.18.1 и scikit-learn 1.9.1. Из корня проекта в новом окружении выполните
+На macOS arm64 проект проверен в чистых окружениях с **CPython 3.12.16 и 3.13.18**. В обоих установлены все 11 зависимостей из [requirements.txt](requirements.txt), прошли 10 тестов и выполнились 6 ноутбуков. Все 18 полученных CSV побайтово совпали с файлами в [results/](results/).
+
+Проверьте версию интерпретатора командой `python3 --version`. Для создания нового окружения и запуска экспериментов выполните из корня проекта
 
 ```bash
-python3.15 -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m pip check
