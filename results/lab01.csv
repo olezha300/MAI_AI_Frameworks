@@ -1,0 +1,25 @@
+lab,task,algorithm,implementation,variant,metric,value,params,seed
+1,classification,KNeighborsClassifier,sklearn,baseline,F1,0.8070175438596491,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,classification,KNeighborsClassifier,sklearn,baseline,Accuracy,0.7105263157894737,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,classification,KNeighborsClassifier,sklearn,baseline,Balanced Accuracy,0.6077441077441077,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,regression,KNeighborsRegressor,sklearn,baseline,RMSE,0.8282852936077093,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,regression,KNeighborsRegressor,sklearn,baseline,MAE,0.613161198764706,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,regression,KNeighborsRegressor,sklearn,baseline,R²,0.7163864252868626,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,classification,KNeighborsClassifier,sklearn,improved,F1,0.8222222222222222,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,classification,KNeighborsClassifier,sklearn,improved,Accuracy,0.7192982456140351,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,classification,KNeighborsClassifier,sklearn,improved,Balanced Accuracy,0.5780022446689113,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,regression,KNeighborsRegressor,sklearn,improved,RMSE,0.8242925782877425,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,regression,KNeighborsRegressor,sklearn,improved,MAE,0.6348455942810162,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,regression,KNeighborsRegressor,sklearn,improved,R²,0.71911413024024,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,classification,KNeighborsClassifier,custom,baseline,F1,0.8070175438596491,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,classification,KNeighborsClassifier,custom,baseline,Accuracy,0.7105263157894737,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,classification,KNeighborsClassifier,custom,baseline,Balanced Accuracy,0.6077441077441077,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,regression,KNeighborsRegressor,custom,baseline,RMSE,0.9725878072123696,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,regression,KNeighborsRegressor,custom,baseline,MAE,0.7099602657058822,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,regression,KNeighborsRegressor,custom,baseline,R²,0.6089567853182026,"{""n_neighbors"": 5, ""scale"": null, ""weights"": ""uniform""}",42
+1,classification,KNeighborsClassifier,custom,improved,F1,0.8222222222222222,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,classification,KNeighborsClassifier,custom,improved,Accuracy,0.7192982456140351,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,classification,KNeighborsClassifier,custom,improved,Balanced Accuracy,0.5780022446689113,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,regression,KNeighborsRegressor,custom,improved,RMSE,0.8773672093491366,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,regression,KNeighborsRegressor,custom,improved,MAE,0.6546003540100344,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42
+1,regression,KNeighborsRegressor,custom,improved,R²,0.6817782123349776,"{""n_neighbors"": 11, ""scale"": ""standard"", ""weights"": ""distance""}",42

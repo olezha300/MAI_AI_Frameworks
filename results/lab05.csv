@@ -1,0 +1,25 @@
+lab,task,algorithm,implementation,variant,metric,value,params,seed
+5,classification,GradientBoostingClassifier,sklearn,baseline,F1,0.8279569892473119,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,sklearn,baseline,Accuracy,0.7192982456140351,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,sklearn,baseline,Balanced Accuracy,0.5510662177328844,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,regression,GradientBoostingRegressor,sklearn,baseline,RMSE,0.7171952860062396,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,regression,GradientBoostingRegressor,sklearn,baseline,MAE,0.5249417285263331,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,regression,GradientBoostingRegressor,sklearn,baseline,R²,0.7873614678387807,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,sklearn,improved,F1,0.8350515463917526,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,sklearn,improved,Accuracy,0.7192982456140351,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,sklearn,improved,Balanced Accuracy,0.5151515151515151,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,regression,GradientBoostingRegressor,sklearn,improved,RMSE,0.4288166931183914,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 70}",42
+5,regression,GradientBoostingRegressor,sklearn,improved,MAE,0.29311215008902275,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 70}",42
+5,regression,GradientBoostingRegressor,sklearn,improved,R²,0.9239830431509884,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 70}",42
+5,classification,GradientBoostingClassifier,custom,baseline,F1,0.8307692307692308,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,custom,baseline,Accuracy,0.7105263157894737,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,custom,baseline,Balanced Accuracy,0.5,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,regression,GradientBoostingRegressor,custom,baseline,RMSE,0.7171952860062396,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,regression,GradientBoostingRegressor,custom,baseline,MAE,0.5249417285263331,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,regression,GradientBoostingRegressor,custom,baseline,R²,0.7873614678387807,"{""learning_rate"": 0.1, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,custom,improved,F1,0.8307692307692308,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,custom,improved,Accuracy,0.7105263157894737,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,classification,GradientBoostingClassifier,custom,improved,Balanced Accuracy,0.5,"{""learning_rate"": 0.05, ""max_depth"": 2, ""n_estimators"": 30}",42
+5,regression,GradientBoostingRegressor,custom,improved,RMSE,0.42898201875114383,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 70}",42
+5,regression,GradientBoostingRegressor,custom,improved,MAE,0.293112150089023,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 70}",42
+5,regression,GradientBoostingRegressor,custom,improved,R²,0.9239244168226091,"{""learning_rate"": 0.05, ""max_depth"": 3, ""n_estimators"": 70}",42

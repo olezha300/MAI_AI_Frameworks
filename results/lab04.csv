@@ -1,0 +1,25 @@
+lab,task,algorithm,implementation,variant,metric,value,params,seed
+4,classification,RandomForestClassifier,sklearn,baseline,F1,0.8222222222222222,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,classification,RandomForestClassifier,sklearn,baseline,Accuracy,0.7192982456140351,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,classification,RandomForestClassifier,sklearn,baseline,Balanced Accuracy,0.5780022446689113,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,sklearn,baseline,RMSE,0.5933624311460365,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,sklearn,baseline,MAE,0.4362898396117647,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,sklearn,baseline,R²,0.8544516777020374,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,classification,RandomForestClassifier,sklearn,improved,F1,0.8342245989304813,"{""max_depth"": 5, ""max_features"": 6, ""n_estimators"": 65}",42
+4,classification,RandomForestClassifier,sklearn,improved,Accuracy,0.7280701754385965,"{""max_depth"": 5, ""max_features"": 6, ""n_estimators"": 65}",42
+4,classification,RandomForestClassifier,sklearn,improved,Balanced Accuracy,0.5572390572390572,"{""max_depth"": 5, ""max_features"": 6, ""n_estimators"": 65}",42
+4,regression,RandomForestRegressor,sklearn,improved,RMSE,0.3936359691583465,"{""max_depth"": null, ""max_features"": 6, ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,sklearn,improved,MAE,0.2681430218588236,"{""max_depth"": null, ""max_features"": 6, ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,sklearn,improved,R²,0.935944464693147,"{""max_depth"": null, ""max_features"": 6, ""n_estimators"": 25}",42
+4,classification,RandomForestClassifier,custom,baseline,F1,0.8248587570621468,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,classification,RandomForestClassifier,custom,baseline,Accuracy,0.7280701754385965,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,classification,RandomForestClassifier,custom,baseline,Balanced Accuracy,0.6021324354657688,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,custom,baseline,RMSE,0.633968233696588,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,custom,baseline,MAE,0.4696158160235295,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,custom,baseline,R²,0.8338493260034303,"{""max_depth"": null, ""max_features"": ""sqrt"", ""n_estimators"": 25}",42
+4,classification,RandomForestClassifier,custom,improved,F1,0.8216216216216217,"{""max_depth"": 5, ""max_features"": 6, ""n_estimators"": 65}",42
+4,classification,RandomForestClassifier,custom,improved,Accuracy,0.7105263157894737,"{""max_depth"": 5, ""max_features"": 6, ""n_estimators"": 65}",42
+4,classification,RandomForestClassifier,custom,improved,Balanced Accuracy,0.5448933782267116,"{""max_depth"": 5, ""max_features"": 6, ""n_estimators"": 65}",42
+4,regression,RandomForestRegressor,custom,improved,RMSE,0.3778304222537615,"{""max_depth"": null, ""max_features"": 6, ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,custom,improved,MAE,0.2611204194823531,"{""max_depth"": null, ""max_features"": 6, ""n_estimators"": 25}",42
+4,regression,RandomForestRegressor,custom,improved,R²,0.9409851972024748,"{""max_depth"": null, ""max_features"": 6, ""n_estimators"": 25}",42
