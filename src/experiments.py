@@ -1,7 +1,9 @@
 import json
+from functools import partial
 
 import numpy as np
 import pandas as pd
+from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import (
     GradientBoostingClassifier,
     GradientBoostingRegressor,
@@ -12,9 +14,11 @@ from sklearn.linear_model import LinearRegression, LogisticRegression
 from sklearn.metrics import (
     accuracy_score,
     balanced_accuracy_score,
+    confusion_matrix,
     f1_score,
     mean_absolute_error,
     r2_score,
+    recall_score,
     root_mean_squared_error,
 )
 from sklearn.model_selection import KFold, StratifiedKFold, cross_val_score
@@ -37,9 +41,12 @@ MODELS = {
 }
 METRICS = {
     "classification": {
-        "F1": f1_score,
-        "Accuracy": accuracy_score,
         "Balanced Accuracy": balanced_accuracy_score,
+        "Accuracy": accuracy_score,
+        "F1": f1_score,
+        "Macro F1": partial(f1_score, average="macro"),
+        "Recall 0": partial(recall_score, pos_label=0),
+        "Recall 1": partial(recall_score, pos_label=1),
     },
     "regression": {
         "RMSE": root_mean_squared_error,
@@ -72,6 +79,8 @@ def candidates(lab, task):
             {"min_samples_split": 16},
             {"max_depth": 4, "min_samples_leaf": 5},
         ]
+        if task == "regression":
+            changes.extend([{"max_depth": depth} for depth in (6, 8, 10)])
     elif lab == 4:
         base = {"n_estimators": 25, "max_depth": None, "max_features": "sqrt"}
         changes = [
@@ -88,6 +97,14 @@ def candidates(lab, task):
             {"max_depth": 3},
             {"n_estimators": 70, "learning_rate": 0.05, "max_depth": 3},
         ]
+        if task == "classification":
+            changes.extend(
+                [
+                    {"n_estimators": 60, "learning_rate": 0.1, "max_depth": 1},
+                    {"n_estimators": 100, "learning_rate": 0.05, "max_depth": 2},
+                    {"n_estimators": 60, "learning_rate": 0.1, "max_depth": 3},
+                ]
+            )
     return [base] + [base | change for change in changes]
 
 
@@ -111,7 +128,7 @@ def tune(lab, task):
     X, _, y, _ = split(task)
     binary = task == "classification"
     cv = (StratifiedKFold if binary else KFold)(5, shuffle=True, random_state=SEED)
-    scoring = "f1" if binary else "neg_root_mean_squared_error"
+    scoring = "balanced_accuracy" if binary else "neg_root_mean_squared_error"
     configs = candidates(lab, task)
     rows = []
     for params in configs:
@@ -131,14 +148,46 @@ def tune(lab, task):
         )
     table = pd.DataFrame(rows)
     means = table["mean"].to_numpy()
-    # Сравниваем лучшую модификацию с исходной даже при отрицательном результате
-    best = 1 + np.argmax(means[1:] if binary else -means[1:])
+    best = np.argmax(means) if binary else np.argmin(means)
+    table["metric"] = next(iter(METRICS[task]))
+    if best == 0:
+        print("Сохранена базовая конфигурация. Ни одно изменение не улучшило CV.")
     table["selected"] = table.index == best
     table.to_csv(RESULTS / f"cv{lab:02}_{task}.csv", index=False)
     print(task, next(iter(METRICS[task])), "изменение относительно строки 0")
     for i in range(1, len(means)):
         print(i, f"{means[i] - means[0]:+.5f}", "← выбрано" if i == best else "")
     return configs[best], table.drop(columns=[f"fold{i}" for i in range(1, 6)])
+
+
+COUNTS = ["TN", "FP", "FN", "TP"]
+
+
+def measure(task, truth, pred):
+    scores = {name: fn(truth, pred) for name, fn in METRICS[task].items()}
+    if task == "classification":
+        matrix = confusion_matrix(truth, pred, labels=[0, 1])
+        scores.update(zip(COUNTS, matrix.ravel(), strict=True))
+    return scores
+
+
+def dummy_scores():
+    X, test, y, truth = split("classification")
+    model = DummyClassifier(strategy="most_frequent").fit(X, y)
+    return pd.Series(
+        measure("classification", truth, model.predict(test)), name="Dummy"
+    )
+
+
+def error_table(records, dummy):
+    df = pd.DataFrame(records)
+    table = df[df.task == "classification"].pivot(
+        index=["lab", "implementation", "variant"], columns="metric", values="value"
+    )
+    table.loc[(0, "Dummy", "most_frequent"), :] = dummy
+    table["Δ BA"] = table["Balanced Accuracy"] - dummy["Balanced Accuracy"]
+    table[COUNTS] = table[COUNTS].astype(int)
+    return table[COUNTS + ["Recall 0", "Recall 1", "Balanced Accuracy", "Δ BA"]]
 
 
 def evaluate(lab, task, params, implementation, variant):
@@ -156,11 +205,11 @@ def evaluate(lab, task, params, implementation, variant):
             "implementation": implementation,
             "variant": variant,
             "metric": metric,
-            "value": fn(truth, pred),
+            "value": value,
             "params": json.dumps(params, sort_keys=True),
             "seed": SEED,
         }
-        for metric, fn in METRICS[task].items()
+        for metric, value in measure(task, truth, pred).items()
     ]
     return rows, model
 

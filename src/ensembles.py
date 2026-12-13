@@ -54,8 +54,12 @@ class Boosting:
         z = np.full(len(y), self.start)
         self.trees, self.history = [], []
         for i in range(self.n):
-            residual = y - (sigmoid(z) if self.classification else z)
-            tree = Tree(False, self.depth, random_state=self.seed + i).fit(X, residual)
+            prediction = sigmoid(z) if self.classification else z
+            residual = y - prediction
+            curvature = prediction * (1 - prediction) if self.classification else None
+            tree = Tree(False, self.depth, random_state=self.seed + i).fit(
+                X, residual, curvature=curvature
+            )
             self.trees.append(tree)
             z += self.rate * tree.predict(X)
             loss = np.logaddexp(0, z) - y * z if self.classification else (y - z) ** 2

@@ -18,15 +18,39 @@ class Tree:
         self.features = max_features
         self.seed = random_state
 
-    def fit(self, X, y):
+    def fit(self, X, y, *, curvature=None):
+        d = np.shape(X)[1]
+        if self.features is None:
+            self.count = d
+        elif self.features == "sqrt":
+            self.count = max(1, int(np.sqrt(d)))
+        elif type(self.features) is int and 1 <= self.features <= d:
+            self.count = self.features
+        else:
+            raise ValueError(
+                "max_features must be None, 'sqrt' or an integer in [1, d]"
+            )
+        if curvature is not None:
+            curvature = np.asarray(curvature, float)
+            if (
+                self.classification
+                or curvature.shape != (len(y),)
+                or np.any(curvature < 0)
+            ):
+                raise ValueError(
+                    "Expected one nonnegative curvature per regression target"
+                )
         self.rng = np.random.default_rng(self.seed)
-        self.root = self.grow(np.asarray(X, float), np.asarray(y, float), 0)
+        self.root = self.grow(np.asarray(X, float), np.asarray(y, float), 0, curvature)
         return self
 
-    def grow(self, X, y, depth):
+    def grow(self, X, y, depth, curvature):
         n, d = X.shape
         mean = y.mean()
         value = int(mean > 0.5) if self.classification else mean
+        if curvature is not None:
+            denominator = curvature.sum()
+            value = y.sum() / denominator if denominator > 1e-12 else 0.0
         if (
             depth == self.depth
             or n < max(self.min_split, 2 * self.leaf)
@@ -34,16 +58,12 @@ class Tree:
         ):
             return value
 
-        count = (
-            max(1, int(np.sqrt(d))) if self.features == "sqrt" else self.features or d
-        )
         best = -1
-        for j in self.rng.permutation(d):
+        for j in self.rng.permutation(d)[: self.count]:
             order = X[:, j].argsort()
             x = X[order, j]
             k = np.flatnonzero(x[:-1] < x[1:]) + 1
             k = k[(k >= self.leaf) & (n - k >= self.leaf)]
-            count -= 1
             if not len(k):
                 continue
             left = np.cumsum(y[order] - mean)[k - 1]
@@ -55,16 +75,24 @@ class Tree:
                 best = gains[i]
                 feature = j
                 threshold = (x[k[i] - 1] + x[k[i]]) / 2
-            if count <= 0:
-                break
         if best < 0:
             return value
         mask = X[:, feature] <= threshold
         return (
             feature,
             threshold,
-            self.grow(X[mask], y[mask], depth + 1),
-            self.grow(X[~mask], y[~mask], depth + 1),
+            self.grow(
+                X[mask],
+                y[mask],
+                depth + 1,
+                None if curvature is None else curvature[mask],
+            ),
+            self.grow(
+                X[~mask],
+                y[~mask],
+                depth + 1,
+                None if curvature is None else curvature[~mask],
+            ),
         )
 
     def predict(self, X):

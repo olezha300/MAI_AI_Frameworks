@@ -1,25 +1,53 @@
 lab,task,algorithm,implementation,variant,metric,value,params,seed
-2,classification,LogisticRegression,sklearn,baseline,F1,0.8222222222222222,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,sklearn,baseline,Accuracy,0.7192982456140351,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
 2,classification,LogisticRegression,sklearn,baseline,Balanced Accuracy,0.5780022446689113,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,Accuracy,0.7192982456140351,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,F1,0.8222222222222222,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,Macro F1,0.5777777777777777,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,Recall 0,0.24242424242424243,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,Recall 1,0.9135802469135802,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,TN,8.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,FP,25.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,FN,7.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,baseline,TP,74.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
 2,regression,LinearRegression,sklearn,baseline,RMSE,0.928893743999009,"{""degree"": 1, ""scale"": ""standard""}",42
 2,regression,LinearRegression,sklearn,baseline,MAE,0.7648011302599232,"{""degree"": 1, ""scale"": ""standard""}",42
 2,regression,LinearRegression,sklearn,baseline,R²,0.6433032199800313,"{""degree"": 1, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,sklearn,improved,F1,0.8128342245989305,"{""C"": 0.1, ""degree"": 1, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,sklearn,improved,Accuracy,0.6929824561403509,"{""C"": 0.1, ""degree"": 1, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,sklearn,improved,Balanced Accuracy,0.5145903479236812,"{""C"": 0.1, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,Balanced Accuracy,0.5780022446689113,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,Accuracy,0.7192982456140351,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,F1,0.8222222222222222,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,Macro F1,0.5777777777777777,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,Recall 0,0.24242424242424243,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,Recall 1,0.9135802469135802,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,TN,8.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,FP,25.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,FN,7.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,sklearn,improved,TP,74.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
 2,regression,LinearRegression,sklearn,improved,RMSE,0.629257873906565,"{""degree"": 2, ""scale"": ""standard""}",42
 2,regression,LinearRegression,sklearn,improved,MAE,0.49594528338327387,"{""degree"": 2, ""scale"": ""standard""}",42
 2,regression,LinearRegression,sklearn,improved,R²,0.8363091401043355,"{""degree"": 2, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,custom,baseline,F1,0.8222222222222222,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,custom,baseline,Accuracy,0.7192982456140351,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
 2,classification,LogisticRegression,custom,baseline,Balanced Accuracy,0.5780022446689113,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,Accuracy,0.7192982456140351,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,F1,0.8222222222222222,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,Macro F1,0.5777777777777777,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,Recall 0,0.24242424242424243,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,Recall 1,0.9135802469135802,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,TN,8.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,FP,25.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,FN,7.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,baseline,TP,74.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
 2,regression,LinearRegression,custom,baseline,RMSE,0.9288937592688581,"{""degree"": 1, ""scale"": ""standard""}",42
 2,regression,LinearRegression,custom,baseline,MAE,0.7648011294432964,"{""degree"": 1, ""scale"": ""standard""}",42
 2,regression,LinearRegression,custom,baseline,R²,0.6433032082527351,"{""degree"": 1, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,custom,improved,F1,0.8128342245989305,"{""C"": 0.1, ""degree"": 1, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,custom,improved,Accuracy,0.6929824561403509,"{""C"": 0.1, ""degree"": 1, ""scale"": ""standard""}",42
-2,classification,LogisticRegression,custom,improved,Balanced Accuracy,0.5145903479236812,"{""C"": 0.1, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,Balanced Accuracy,0.5780022446689113,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,Accuracy,0.7192982456140351,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,F1,0.8222222222222222,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,Macro F1,0.5777777777777777,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,Recall 0,0.24242424242424243,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,Recall 1,0.9135802469135802,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,TN,8.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,FP,25.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,FN,7.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
+2,classification,LogisticRegression,custom,improved,TP,74.0,"{""C"": 1.0, ""degree"": 1, ""scale"": ""standard""}",42
 2,regression,LinearRegression,custom,improved,RMSE,0.629257980779598,"{""degree"": 2, ""scale"": ""standard""}",42
 2,regression,LinearRegression,custom,improved,MAE,0.49594521442052464,"{""degree"": 2, ""scale"": ""standard""}",42
 2,regression,LinearRegression,custom,improved,R²,0.8363090845018842,"{""degree"": 2, ""scale"": ""standard""}",42

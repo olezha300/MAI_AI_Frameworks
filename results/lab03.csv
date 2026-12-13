@@ -1,25 +1,53 @@
 lab,task,algorithm,implementation,variant,metric,value,params,seed
-3,classification,DecisionTreeClassifier,sklearn,baseline,F1,0.7160493827160493,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,sklearn,baseline,Accuracy,0.5964912280701754,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
 3,classification,DecisionTreeClassifier,sklearn,baseline,Balanced Accuracy,0.5095398428731762,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,Accuracy,0.5964912280701754,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,F1,0.7160493827160493,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,Macro F1,0.5095398428731762,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,Recall 0,0.30303030303030304,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,Recall 1,0.7160493827160493,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,TN,10.0,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,FP,23.0,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,FN,23.0,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,baseline,TP,58.0,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
 3,regression,DecisionTreeRegressor,sklearn,baseline,RMSE,0.730784750153865,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
 3,regression,DecisionTreeRegressor,sklearn,baseline,MAE,0.3569892529411765,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
 3,regression,DecisionTreeRegressor,sklearn,baseline,R²,0.7792269461901897,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,sklearn,improved,F1,0.819672131147541,"{""max_depth"": 4, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,sklearn,improved,Accuracy,0.7105263157894737,"{""max_depth"": 4, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,sklearn,improved,Balanced Accuracy,0.5538720538720538,"{""max_depth"": 4, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
-3,regression,DecisionTreeRegressor,sklearn,improved,RMSE,0.7986883884418173,"{""max_depth"": 4, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,regression,DecisionTreeRegressor,sklearn,improved,MAE,0.449586246724599,"{""max_depth"": 4, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,regression,DecisionTreeRegressor,sklearn,improved,R²,0.7362928809864164,"{""max_depth"": 4, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,custom,baseline,F1,0.7469879518072289,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,custom,baseline,Accuracy,0.631578947368421,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,Balanced Accuracy,0.5650953984287318,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,Accuracy,0.6754385964912281,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,F1,0.783625730994152,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,Macro F1,0.567251461988304,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,Recall 0,0.30303030303030304,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,Recall 1,0.8271604938271605,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,TN,10.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,FP,23.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,FN,14.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,sklearn,improved,TP,67.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,regression,DecisionTreeRegressor,sklearn,improved,RMSE,0.730784750153865,"{""max_depth"": 10, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,regression,DecisionTreeRegressor,sklearn,improved,MAE,0.3569892529411765,"{""max_depth"": 10, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,regression,DecisionTreeRegressor,sklearn,improved,R²,0.7792269461901897,"{""max_depth"": 10, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
 3,classification,DecisionTreeClassifier,custom,baseline,Balanced Accuracy,0.5342312008978676,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,Accuracy,0.631578947368421,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,F1,0.7469879518072289,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,Macro F1,0.5347842984842596,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,Recall 0,0.30303030303030304,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,Recall 1,0.7654320987654321,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,TN,10.0,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,FP,23.0,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,FN,19.0,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,baseline,TP,62.0,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
 3,regression,DecisionTreeRegressor,custom,baseline,RMSE,0.7355990150674152,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
 3,regression,DecisionTreeRegressor,custom,baseline,MAE,0.35698923970588237,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
 3,regression,DecisionTreeRegressor,custom,baseline,R²,0.7763085466974239,"{""max_depth"": null, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,custom,improved,F1,0.819672131147541,"{""max_depth"": 4, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,custom,improved,Accuracy,0.7105263157894737,"{""max_depth"": 4, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
-3,classification,DecisionTreeClassifier,custom,improved,Balanced Accuracy,0.5538720538720538,"{""max_depth"": 4, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
-3,regression,DecisionTreeRegressor,custom,improved,RMSE,0.7986883884418174,"{""max_depth"": 4, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,regression,DecisionTreeRegressor,custom,improved,MAE,0.44958624672459896,"{""max_depth"": 4, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
-3,regression,DecisionTreeRegressor,custom,improved,R²,0.7362928809864163,"{""max_depth"": 4, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,Balanced Accuracy,0.5650953984287318,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,Accuracy,0.6754385964912281,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,F1,0.783625730994152,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,Macro F1,0.567251461988304,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,Recall 0,0.30303030303030304,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,Recall 1,0.8271604938271605,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,TN,10.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,FP,23.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,FN,14.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,classification,DecisionTreeClassifier,custom,improved,TP,67.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""min_samples_split"": 2}",42
+3,regression,DecisionTreeRegressor,custom,improved,RMSE,0.7355990150674152,"{""max_depth"": 10, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,regression,DecisionTreeRegressor,custom,improved,MAE,0.35698923970588237,"{""max_depth"": 10, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42
+3,regression,DecisionTreeRegressor,custom,improved,R²,0.7763085466974239,"{""max_depth"": 10, ""min_samples_leaf"": 1, ""min_samples_split"": 2}",42

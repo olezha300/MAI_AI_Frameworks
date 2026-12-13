@@ -6,7 +6,7 @@ def sigmoid(z):
 
 
 class Regression:
-    """Линейная или бинарная логистическая регрессия."""
+    # Линейная или бинарная логистическая регрессия
 
     def __init__(self, classification, C=1.0):
         self.classification = classification
@@ -28,7 +28,7 @@ class Regression:
         X = np.column_stack((np.ones(len(X)), X))
         y = np.asarray(y)
         self.w = np.zeros(X.shape[1])
-        # Верхняя оценка кривизны задаёт безопасный шаг 1/L.
+        # Верхняя оценка кривизны задаёт безопасный шаг 1/L
         norm2 = np.linalg.norm(X, 2) ** 2
         L = (0.25 * norm2 + 1 / self.C if self.classification else 2 * norm2) / len(y)
         self.history = []
