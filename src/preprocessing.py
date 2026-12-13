@@ -13,6 +13,7 @@ from sklearn.preprocessing import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT / "data"
 RESULTS = ROOT / "results"
 RESULTS.mkdir(exist_ok=True)
 SEED = 42
@@ -24,7 +25,7 @@ def raw(task):
     if task == "classification":
         cols = "age sex bilirubin direct_bilirubin alkphos ALT AST protein albumin AG target"
         data = pd.read_csv(
-            ROOT / "Indian Liver Patient Dataset (ILPD).csv",
+            DATA_DIR / "ilpd/ilpd.csv",
             header=None,
             names=cols.split(),
         )
@@ -32,7 +33,7 @@ def raw(task):
         data["target"] = data.target.map({1: 1, 2: 0})
     else:
         data = pd.read_csv(
-            ROOT / "servo/servo.data",
+            DATA_DIR / "servo/servo.data",
             header=None,
             names=["motor", "screw", "pgain", "vgain", "target"],
         )
